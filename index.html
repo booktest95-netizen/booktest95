@@ -4,443 +4,142 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>六十年老店·恆發肉店 | 台灣傳統市場 堅持台灣豬肉</title>
-    <!-- Google Fonts 及 Font Awesome 6 (免費圖標) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;700;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Noto Serif TC', 'Inter', sans-serif;
-            background: #fef7e8;
-            color: #2c2418;
-            line-height: 1.5;
-            scroll-behavior: smooth;
+            background: #fef7e8; color: #2c2418; line-height: 1.5; scroll-behavior: smooth;
         }
-
-        /* 懷舊木質風格 */
         .bg-pattern {
-            background-image: repeating-linear-gradient(45deg, rgba(210, 180, 140, 0.08) 0px, rgba(210, 180, 140, 0.08) 2px, transparent 2px, transparent 8px);
+            background-image: repeating-linear-gradient(45deg, rgba(210,180,140,0.08) 0px, rgba(210,180,140,0.08) 2px, transparent 2px, transparent 8px);
         }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 
-        .container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        /* 頁首區塊 */
         .hero {
             background: linear-gradient(135deg, #5e2e1c 0%, #8b3c1c 100%);
-            color: #fff3e0;
-            padding: 2.5rem 0 3rem;
-            border-bottom: 8px solid #f5b642;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            color: #fff3e0; padding: 2.5rem 0 3rem;
+            border-bottom: 8px solid #f5b642; box-shadow: 0 8px 20px rgba(0,0,0,0.1);
         }
-
-        .hero-content {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .brand {
-            flex: 2;
-        }
-
+        .hero-content { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2rem; }
+        .brand { flex: 2; }
         .badge-year {
-            display: inline-block;
-            background: #f5b642;
-            color: #3e1c0c;
-            font-weight: 800;
-            padding: 0.3rem 1rem;
-            border-radius: 40px;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            margin-bottom: 1rem;
+            display: inline-block; background: #f5b642; color: #3e1c0c;
+            font-weight: 800; padding: 0.3rem 1rem; border-radius: 40px;
+            font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 1rem;
             box-shadow: 0 2px 6px rgba(0,0,0,0.2);
         }
-
-        h1 {
-            font-size: 2.8rem;
-            font-weight: 800;
-            letter-spacing: 2px;
-            line-height: 1.2;
-            margin-bottom: 0.5rem;
-            text-shadow: 2px 2px 0 #3e1c0c;
-        }
-
-        .subhead {
-            font-size: 1.2rem;
-            opacity: 0.95;
-            margin-top: 0.5rem;
-            border-left: 4px solid #f5b642;
-            padding-left: 1rem;
-        }
-
+        h1 { font-size: 2.8rem; font-weight: 800; letter-spacing: 2px; line-height: 1.2; margin-bottom: 0.5rem; text-shadow: 2px 2px 0 #3e1c0c; }
+        .subhead { font-size: 1.2rem; opacity: 0.95; margin-top: 0.5rem; border-left: 4px solid #f5b642; padding-left: 1rem; }
         .features {
-            flex: 1.2;
-            background: rgba(0,0,0,0.3);
-            backdrop-filter: blur(4px);
-            border-radius: 48px;
-            padding: 1.2rem 1.8rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            justify-content: center;
+            flex: 1.2; background: rgba(0,0,0,0.3); backdrop-filter: blur(4px);
+            border-radius: 48px; padding: 1.2rem 1.8rem;
+            display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
         }
+        .feature-item { display: flex; align-items: center; gap: 10px; font-weight: 500; font-size: 1rem; }
+        .feature-item i { font-size: 1.6rem; color: #f5b642; }
 
-        .feature-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-weight: 500;
-            font-size: 1rem;
-        }
-
-        .feature-item i {
-            font-size: 1.6rem;
-            color: #f5b642;
-        }
-
-        /* 店家介紹卡片 */
         .intro-section {
-            background: white;
-            border-radius: 32px;
-            margin: 2rem 0;
-            padding: 2rem;
-            box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+            background: white; border-radius: 32px; margin: 2rem 0;
+            padding: 2rem; box-shadow: 0 12px 24px rgba(0,0,0,0.05);
             border: 1px solid #f0e2ce;
-            transition: all 0.2s;
         }
+        .intro-grid { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; }
+        .intro-text { flex: 2; }
+        .intro-text h2 { font-size: 1.9rem; color: #5e2e1c; border-left: 6px solid #f5b642; padding-left: 1rem; margin-bottom: 1rem; }
+        .intro-text p { margin-bottom: 1rem; font-size: 1.05rem; color: #3e2a22; }
+        .intro-highlight { background: #fef0df; padding: 1rem 1.5rem; border-radius: 28px; margin-top: 1rem; font-weight: 500; }
+        .intro-icon { flex: 1; text-align: center; background: #fff7ef; border-radius: 40px; padding: 1rem; }
+        .intro-icon i { font-size: 5rem; color: #bc6f3a; }
 
-        .intro-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .intro-text {
-            flex: 2;
-        }
-
-        .intro-text h2 {
-            font-size: 1.9rem;
-            color: #5e2e1c;
-            border-left: 6px solid #f5b642;
-            padding-left: 1rem;
-            margin-bottom: 1rem;
-        }
-
-        .intro-text p {
-            margin-bottom: 1rem;
-            font-size: 1.05rem;
-            color: #3e2a22;
-        }
-
-        .intro-highlight {
-            background: #fef0df;
-            padding: 1rem 1.5rem;
-            border-radius: 28px;
-            margin-top: 1rem;
-            font-weight: 500;
-        }
-
-        .intro-icon {
-            flex: 1;
-            text-align: center;
-            background: #fff7ef;
-            border-radius: 40px;
-            padding: 1rem;
-        }
-
-        .intro-icon i {
-            font-size: 5rem;
-            color: #bc6f3a;
-        }
-
-        /* 全新傳統市場氛圍插圖區塊 */
         .market-illustration {
-            background: #fff6ea;
-            border-radius: 56px;
-            margin: 2rem 0 2rem;
-            padding: 1.8rem 1.5rem;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            background: #fff6ea; border-radius: 56px; margin: 2rem 0;
+            padding: 1.8rem 1.5rem; box-shadow: 0 10px 20px rgba(0,0,0,0.05);
             border: 1px solid #f1e2cf;
-            transition: all 0.3s ease;
         }
-
-        .illustration-inner {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 1.8rem;
-        }
-
+        .illustration-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.8rem; }
         .market-stall {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            background: #ffffffcc;
-            backdrop-filter: blur(2px);
-            padding: 1rem 1.2rem;
-            border-radius: 60px;
-            min-width: 100px;
-            transition: transform 0.2s;
+            display: flex; flex-direction: column; align-items: center; text-align: center;
+            background: #ffffffcc; padding: 1rem 1.2rem; border-radius: 60px; min-width: 100px;
         }
-
-        .market-stall:hover {
-            transform: translateY(-6px);
-        }
-
-        .stall-icon {
-            font-size: 3rem;
-            filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.1));
-        }
-
-        .stall-text {
-            margin-top: 0.5rem;
-            font-weight: 600;
-            color: #7b4a2a;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-        }
-
+        .stall-icon { font-size: 3rem; filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.1)); }
+        .stall-text { margin-top: 0.5rem; font-weight: 600; color: #7b4a2a; font-size: 0.9rem; letter-spacing: 1px; }
         .market-quote {
-            max-width: 320px;
-            background: #ffe6ce;
-            border-radius: 50px;
-            padding: 0.8rem 1.5rem;
-            font-size: 1rem;
-            font-weight: 500;
-            color: #5a2e1a;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-            display: flex;
-            align-items: center;
-            gap: 12px;
+            max-width: 320px; background: #ffe6ce; border-radius: 50px;
+            padding: 0.8rem 1.5rem; font-size: 1rem; font-weight: 500; color: #5a2e1a;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 12px;
         }
-
-        .market-quote i {
-            font-size: 1.6rem;
-            color: #c97e3a;
-        }
-
+        .market-quote i { font-size: 1.6rem; color: #c97e3a; }
         .hand-drawn-line {
-            width: 100%;
-            height: 4px;
+            width: 100%; height: 4px; margin: 1.2rem 0 0.5rem; border-radius: 2px;
             background: repeating-linear-gradient(90deg, #e2bc8c, #e2bc8c 12px, #ffefdb 12px, #ffefdb 24px);
-            margin: 1.2rem 0 0.5rem;
-            border-radius: 2px;
         }
 
-        /* 分類標題區 */
-        .category {
-            margin-top: 3rem;
-            margin-bottom: 2rem;
-        }
-
+        .category { margin-top: 3rem; margin-bottom: 2rem; }
         .category-header {
-            display: flex;
-            align-items: baseline;
-            gap: 12px;
-            flex-wrap: wrap;
-            border-bottom: 3px solid #e7c8a0;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.8rem;
+            display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+            border-bottom: 3px solid #e7c8a0; padding-bottom: 0.5rem; margin-bottom: 1.8rem;
+            cursor: pointer; user-select: none;
         }
-
-        .category-icon {
-            font-size: 2rem;
-        }
-
-        .category-title {
-            font-size: 2rem;
-            font-weight: 800;
-            color: #4a2a1a;
-            letter-spacing: 2px;
-        }
-
+        .category-icon { font-size: 2rem; }
+        .category-title { font-size: 2rem; font-weight: 800; color: #4a2a1a; letter-spacing: 2px; }
         .category-count {
-            background: #d9c2a7;
-            padding: 0.2rem 0.8rem;
-            border-radius: 30px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: #2c1a10;
+            background: #d9c2a7; padding: 0.2rem 0.8rem; border-radius: 30px;
+            font-size: 0.9rem; font-weight: 500; color: #2c1a10;
         }
+        .toggle-icon { margin-left: 12px; font-size: 0.9rem; opacity: 0.6; }
 
-        /* 產品卡片網格 */
         .product-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-            gap: 1.5rem;
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.5rem;
         }
-
         .product-card {
-            background: white;
-            border-radius: 28px;
-            overflow: hidden;
-            transition: all 0.25s ease;
-            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04);
-            border: 1px solid #f3e5d4;
-            display: flex;
-            flex-direction: column;
-            position: relative;
+            background: white; border-radius: 20px; overflow: hidden;
+            transition: all 0.25s ease; box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+            border: 1px solid #f3e5d4; display: flex; flex-direction: column;
         }
-
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 18px 30px rgba(0, 0, 0, 0.08);
-            border-color: #e2c7a4;
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 18px 30px rgba(0,0,0,0.1); border-color: #e2c7a4; }
+        .product-img-wrap {
+            width: 100%; aspect-ratio: 4/3; background: #faf6f0; overflow: hidden;
+            display: flex; align-items: center; justify-content: center;
         }
-
-        .card-body {
-            padding: 1.2rem 1.2rem 1.2rem;
-            flex: 1;
+        .product-img-wrap img {
+            width: 100%; height: 100%; object-fit: contain; transition: transform 0.3s;
         }
-
-        .product-name {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #3d2b1d;
-            margin-bottom: 0.5rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            flex-wrap: wrap;
-            gap: 5px;
+        .product-card:hover .product-img-wrap img { transform: scale(1.05); }
+        .card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
+        .product-name { font-size: 1.1rem; font-weight: 700; color: #3d2b1d; margin-bottom: 0.4rem; line-height: 1.3; }
+        .product-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 0.5rem; }
+        .tag { font-size: 0.72rem; padding: 0.15rem 0.55rem; border-radius: 20px; font-weight: 500; }
+        .tag-temp { background: #f2e6da; color: #8b5a2e; }
+        .tag-weight { background: #eef5ea; color: #2f5e3a; }
+        .product-desc { font-size: 0.8rem; color: #8b6f50; margin-bottom: 0.5rem; }
+        .product-price-row {
+            margin-top: auto; display: flex; justify-content: space-between; align-items: baseline;
+            border-top: 1px dashed #eedbc8; padding-top: 0.6rem;
         }
-
-        .product-name span {
-            background: #fef1e0;
-            font-size: 0.7rem;
-            font-weight: normal;
-            padding: 0.2rem 0.6rem;
-            border-radius: 20px;
-            color: #b45f2b;
-        }
-
-        .product-desc {
-            font-size: 0.85rem;
-            color: #8b6f50;
-            margin-bottom: 0.7rem;
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .product-weight {
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: #2f5e3a;
-            background: #eef5ea;
-            display: inline-block;
-            padding: 0.2rem 0.7rem;
-            border-radius: 30px;
-            margin-bottom: 0.6rem;
-        }
-
-        .product-temp {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.8rem;
-            background: #f2e6da;
-            padding: 0.2rem 0.7rem;
-            border-radius: 20px;
-            color: #8b5a2e;
-        }
-
-        .product-temp i {
-            font-size: 0.75rem;
-        }
-
-        .spec-badge {
-            margin-top: 0.5rem;
-            font-size: 0.75rem;
-            color: #a5703e;
-            border-top: 1px dashed #eedbc8;
-            padding-top: 0.5rem;
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
+        .product-price { font-size: 1.4rem; font-weight: 800; color: #c0392b; }
+        .product-badge { font-size: 0.72rem; color: #b45f2b; background: #fef1e0; padding: 0.15rem 0.5rem; border-radius: 20px; }
 
         .footer {
-            background: #2c1a12;
-            color: #ebd5b3;
-            margin-top: 4rem;
-            padding: 2.5rem 0;
-            text-align: center;
-            font-size: 0.9rem;
+            background: #2c1a12; color: #ebd5b3; margin-top: 4rem;
+            padding: 2.5rem 0; text-align: center; font-size: 0.9rem;
         }
+        .footer a { color: #f5d6a8; text-decoration: none; border-bottom: 1px dotted #f5d6a8; }
+        .footer a:hover { color: #ffecb3; }
 
-        .footer a {
-            color: #f5d6a8;
-            text-decoration: none;
-            border-bottom: 1px dotted #f5d6a8;
-        }
-
-        .footer a:hover {
-            color: #ffecb3;
-            border-bottom: 1px solid #ffecb3;
-        }
+        hr { border: none; height: 1px; background: linear-gradient(to right, #e7c8a0, transparent); margin: 1rem 0; }
 
         @media (max-width: 768px) {
-            .container {
-                padding: 0 16px;
-            }
-            h1 {
-                font-size: 2rem;
-            }
-            .hero-content {
-                flex-direction: column;
-                text-align: center;
-            }
-            .subhead {
-                border-left: none;
-                text-align: center;
-                padding-left: 0;
-            }
-            .category-title {
-                font-size: 1.6rem;
-            }
-            .product-grid {
-                grid-template-columns: 1fr;
-            }
-            .intro-grid {
-                flex-direction: column;
-            }
-            .market-illustration .illustration-inner {
-                flex-direction: column;
-                gap: 1rem;
-            }
-            .market-quote {
-                max-width: 100%;
-                justify-content: center;
-            }
-        }
-
-        button, .no-click {
-            user-select: none;
-        }
-
-        hr {
-            border: none;
-            height: 1px;
-            background: linear-gradient(to right, #e7c8a0, transparent);
-            margin: 1rem 0;
+            .container { padding: 0 16px; }
+            h1 { font-size: 2rem; }
+            .hero-content { flex-direction: column; text-align: center; }
+            .subhead { border-left: none; text-align: center; padding-left: 0; }
+            .category-title { font-size: 1.6rem; }
+            .product-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+            .intro-grid { flex-direction: column; }
         }
     </style>
 </head>
@@ -462,7 +161,6 @@
     </div>
 
     <div class="container">
-        <!-- 品牌介紹區塊 -->
         <div class="intro-section">
             <div class="intro-grid">
                 <div class="intro-text">
@@ -481,7 +179,6 @@
             </div>
         </div>
 
-        <!-- 🌟 傳統市場氛圍插畫區 🌟 -->
         <div class="market-illustration">
             <div class="illustration-inner">
                 <div class="market-stall">
@@ -511,7 +208,6 @@
             </div>
         </div>
 
-        <!-- 商品展示區域 動態產生 JS 載入 -->
         <div id="product-sections"></div>
     </div>
 
@@ -519,7 +215,7 @@
         <div class="container">
             <p><i class="fas fa-map-marker-alt"></i> 台北市中正區羅斯福路一段8號B1-57攤 (南門市場本舖) ｜ ☎ 02-2351-3553</p>
             <p>
-                <i class="fab fa-line"></i> LINE 官方帳號：<a href="https://line.me/R/ti/p/@540dbsji" target="_blank" rel="noopener noreferrer">@540dbsji</a> 
+                <i class="fab fa-line"></i> LINE 官方帳號：<a href="https://line.me/R/ti/p/@540dbsji" target="_blank" rel="noopener noreferrer">@540dbsji</a>
                 ｜ 歡迎線上詢問、預訂肉品
             </p>
             <p>營業時間：週二至週日 07:00 - 18:30 (週一公休)</p>
@@ -528,67 +224,71 @@
     </div>
 
     <script>
-        // 產品資料（完整保留）
         const porkProducts = [
-            { name: "排骨【未斷筋】", spec: "2片裝", weight: "300±10g", temp: "冷藏", badge: "招牌排骨" },
-            { name: "燒烤梅花肉 (切塊)", spec: "烤肉/燉滷適用", weight: "300±5g", temp: "冷藏", badge: "燒烤推薦" },
-            { name: "厚切燒烤梅花肉", spec: "3片裝·厚切多汁", weight: "300±5g", temp: "冷藏", badge: "厚切系列" },
-            { name: "整支豬大骨", spec: "熬湯首選", weight: "600±30g", temp: "冷藏", badge: "湯底必備" },
-            { name: "豬尾巴", spec: "膠質豐富", weight: "300g", temp: "冷藏", badge: "限量" },
-            { name: "燉湯龍骨", spec: "脊椎部位，湯頭濃郁", weight: "300±5g", temp: "冷藏", badge: "燉湯" },
-            { name: "韓式燒烤厚切五花肉", spec: "2片裝·油脂均勻", weight: "300±5g", temp: "冷藏", badge: "韓式風味" },
-            { name: "上後腿肉 (老鼠肉)", spec: "極嫩部位，少油脂", weight: "500±50g", temp: "冷藏", badge: "限量軟嫩" },
-            { name: "小里肌肉", spec: "全瘦肉，適合快炒", weight: "300g", temp: "冷藏", badge: "健身最愛" },
-            { name: "五花白肉片", spec: "火鍋/燒烤", weight: "300g / 600g", temp: "冷凍", badge: "雙規格" },
-            { name: "霜降火鍋豬肉片", spec: "油花如雪", weight: "600g (±10%)", temp: "冷凍", badge: "火鍋王" },
-            { name: "五花肉 (切塊)", spec: "紅燒滷肉最佳", weight: "300g", temp: "冷藏", badge: "家常必備" },
-            { name: "豬梅花肉片", spec: "火鍋/燒烤通用", weight: "300g / 600g", temp: "冷凍", badge: "人氣NO.1" },
-            { name: "梅花大塊肉", spec: "整塊原肉，可客製", weight: "300g", temp: "冷藏", badge: "客製首選" },
-            { name: "大腸頭", spec: "處理乾淨，滷味必備", weight: "400±60g", temp: "冷藏", badge: "熟食滷味" },
-            { name: "豬軟骨", spec: "軟骨脆口", weight: "300g (±10%)", temp: "冷藏", badge: "燉湯專用" },
-            { name: "切塊梅花排", spec: "帶骨梅花，鮮嫩", weight: "300g", temp: "冷藏", badge: "排類" },
-            { name: "五花肉 (整塊不切)", spec: "完整五花條", weight: "300g", temp: "冷藏", badge: "拜拜/自切" },
-            { name: "一切二豬大骨", spec: "切半方便熬湯", weight: "600±30g", temp: "冷藏", badge: "湯頭濃郁" },
-            { name: "絞肉 (粗)", spec: "粗絞口感佳", weight: "300g", temp: "冷藏", badge: "水餃肉燥" },
-            { name: "切片燒烤霜降肉", spec: "霜降部位，極致油花", weight: "300±5g", temp: "冷藏", badge: "頂級燒烤" },
-            { name: "松板肉", spec: "黃金六兩，脆口", weight: "325±25g", temp: "冷藏", badge: "珍稀部位" },
-            { name: "霜降豬肉整塊", spec: "整塊霜降，自切厚度", weight: "300g (±10%)", temp: "冷藏", badge: "職人推薦" },
-            { name: "肋排 (切塊)", spec: "肉多骨細", weight: "300g", temp: "冷藏", badge: "糖醋肋排" },
-            { name: "小腸", spec: "處理乾淨，適合滷/烤", weight: "300g", temp: "冷藏", badge: "小酌必備" },
-            { name: "自製豬油", spec: "純豬板油提煉", weight: "300±20g", temp: "冷藏", badge: "古早味" }
+            { img: "商品圖片/17_自製豬油_80.jpg", name: "自製豬油", spec: "純豬板油提煉", weight: "300±20g", temp: "冷藏", price: 80, badge: "古早味" },
+            { img: "商品圖片/05_整支豬大骨_80.jpg", name: "整支豬大骨", spec: "熬湯首選", weight: "600±30g", temp: "冷藏", price: 80, badge: "湯底必備" },
+            { img: "商品圖片/32_一切二豬大骨_80.jpg", name: "一切二豬大骨", spec: "切半方便熬湯", weight: "600±30g", temp: "冷藏", price: 80, badge: "湯頭濃郁" },
+            { img: "商品圖片/14_燉湯龍骨_75.jpg", name: "燉湯龍骨", spec: "脊椎部位，湯頭濃郁", weight: "300±5g", temp: "冷藏", price: 75, badge: "燉湯" },
+            { img: "商品圖片/22_豬尾巴_130.jpg", name: "豬尾巴", spec: "膠質豐富", weight: "300g", temp: "冷藏", price: 130, badge: "限量" },
+            { img: "商品圖片/02_小里肌肉_160.jpg", name: "小里肌肉", spec: "全瘦肉，適合快炒", weight: "300g", temp: "冷藏", price: 160, badge: "健身最愛" },
+            { img: "商品圖片/21_大腸頭_150.jpg", name: "大腸頭", spec: "處理乾淨，滷味必備", weight: "400±60g", temp: "冷藏", price: 150, badge: "熟食滷味" },
+            { img: "商品圖片/11_小腸_115.jpg", name: "小腸", spec: "處理乾淨，適合滷/烤", weight: "300g", temp: "冷藏", price: 115, badge: "小酌必備" },
+            { img: "商品圖片/31_豬軟骨_150.jpg", name: "豬軟骨", spec: "軟骨脆口", weight: "300±10%g", temp: "冷藏", price: 150, badge: "燉湯專用" },
+            { img: "商品圖片/19_松板肉_260.jpg", name: "松板肉", spec: "黃金六兩，脆口", weight: "325±25g", temp: "冷藏", price: 260, badge: "珍稀部位" },
+            { img: "商品圖片/29_梅花大塊肉_150.jpg", name: "梅花大塊肉", spec: "整塊原肉，可客製", weight: "300g", temp: "冷藏", price: 150, badge: "客製首選" },
+            { img: "商品圖片/03_切塊梅花排_130.jpg", name: "切塊梅花排", spec: "帶骨梅花，鮮嫩", weight: "300g", temp: "冷藏", price: 130, badge: "排類" },
+            { img: "商品圖片/18_厚切燒烤梅花肉3片_150.jpg", name: "厚切燒烤梅花肉(3片)", spec: "3片裝·厚切多汁", weight: "300±5g", temp: "冷藏", price: 150, badge: "厚切系列" },
+            { img: "商品圖片/12_切塊燒烤梅花肉_150.jpg", name: "(切塊)燒烤梅花肉", spec: "烤肉/燉滷適用", weight: "300±5g", temp: "冷藏", price: 150, badge: "燒烤推薦" },
+            { img: "商品圖片/30_霜降豬肉整塊_170.jpg", name: "霜降豬肉整塊", spec: "整塊霜降，自切厚度", weight: "300±10%g", temp: "冷藏", price: 170, badge: "職人推薦" },
+            { img: "商品圖片/04_切片燒烤霜降肉_170.jpg", name: "切片燒烤霜降肉", spec: "霜降部位，極致油花", weight: "300±5g", temp: "冷藏", price: 170, badge: "頂級燒烤" },
+            { img: "商品圖片/20_排骨未斷筋2片_110.jpg", name: "排骨【未斷筋】2片", spec: "2片裝", weight: "300±10g", temp: "冷藏", price: 110, badge: "招牌排骨" },
+            { img: "商品圖片/09_排骨已斷筋2片_110.jpg", name: "排骨【已斷筋】2片", spec: "2片裝·口感軟嫩", weight: "300±10g", temp: "冷藏", price: 110, badge: "入口即化" },
+            { img: "商品圖片/35_肋排切塊_155.jpg", name: "肋排(切塊)", spec: "肉多骨細", weight: "300g", temp: "冷藏", price: 155, badge: "糖醋肋排" },
+            { img: "商品圖片/23_五花肉整塊不切_150.jpg", name: "五花肉(整塊不切)", spec: "完整五花條", weight: "300g", temp: "冷藏", price: 150, badge: "拜拜/自切" },
+            { img: "商品圖片/16_五花肉切塊_150.jpg", name: "五花肉(切塊)", spec: "紅燒滷肉最佳", weight: "300g", temp: "冷藏", price: 150, badge: "家常必備" },
+            { img: "商品圖片/10_韓式燒烤厚切五花肉2片_150.jpg", name: "韓式厚切五花肉2片", spec: "2片裝·油脂均勻", weight: "300±5g", temp: "冷藏", price: 150, badge: "韓式風味" },
+            { img: "商品圖片/36_五花白肉片300g_150.jpg", name: "五花白肉片 300g", spec: "火鍋/燒烤", weight: "300g", temp: "冷凍", price: 150, badge: "小家庭" },
+            { img: "商品圖片/24_五花白肉片_300.jpg", name: "五花白肉片 600g", spec: "火鍋/燒烤", weight: "600g", temp: "冷凍", price: 300, badge: "大份量" },
+            { img: "商品圖片/08_豬梅花肉片_155.jpg", name: "豬梅花肉片 300g", spec: "火鍋/燒烤通用", weight: "300g", temp: "冷凍", price: 155, badge: "人氣NO.1" },
+            { img: "商品圖片/25_豬梅花肉片600g_300.jpg", name: "豬梅花肉片 600g", spec: "火鍋/燒烤通用", weight: "600g", temp: "冷凍", price: 300, badge: "大份量" },
+            { img: "商品圖片/33_霜降火鍋豬肉片_340.jpg", name: "霜降火鍋豬肉片", spec: "油花如雪", weight: "600±10%g", temp: "冷凍", price: 340, badge: "火鍋王" },
+            { img: "商品圖片/34_上後腿肉老鼠肉_220.jpg", name: "上後腿肉(老鼠肉)", spec: "極嫩部位，少油脂", weight: "500±50g", temp: "冷藏", price: 220, badge: "限量軟嫩" },
+            { img: "商品圖片/06_絞肉粗_150.jpg", name: "絞肉(粗)", spec: "粗絞口感佳", weight: "300g", temp: "冷藏", price: 150, badge: "水餃肉燥" }
         ];
 
         const beefProducts = [
-            { name: "火鍋雪花牛肉片", spec: "美國進口，油花豐富", weight: "300g / 600g", temp: "冷凍", badge: "火鍋人氣" },
-            { name: "美國牛小排肉片", spec: "高級燒烤/火鍋", weight: "300±10g", temp: "冷凍", badge: "頂級牛小排" }
+            { img: "商品圖片/13_火鍋雪花牛肉片_290.jpg", name: "火鍋雪花牛肉片 300g", spec: "美國進口，油花豐富", weight: "300g", temp: "冷凍", price: 290, badge: "火鍋人氣" },
+            { img: "商品圖片/28_火鍋雪花牛肉片600g_580.jpg", name: "火鍋雪花牛肉片 600g", spec: "美國進口，油花豐富", weight: "600g", temp: "冷凍", price: 580, badge: "大份量" },
+            { img: "商品圖片/26_牛小排肉片_560.jpg", name: "美國牛小排肉片", spec: "高級燒烤/火鍋", weight: "300±10g", temp: "冷凍", price: 560, badge: "頂級牛小排" }
         ];
 
         const lambProducts = [
-            { name: "火鍋羊肉片", spec: "肉質鮮嫩無腥味", weight: "600g", temp: "冷凍", badge: "羊肉爐必備" },
-            { name: "羊肉塊帶皮帶骨", spec: "油脂適中", weight: "300g", temp: "冷凍", badge: "獨家販售" }
+            { img: "商品圖片/27_火鍋羊肉片_380.jpg", name: "火鍋羊肉片", spec: "肉質鮮嫩無腥味", weight: "500g", temp: "冷凍", price: 380, badge: "羊肉爐必備" },
+            { img: "商品圖片/01_火鍋羊五花肉片_280.jpg", name: "火鍋羊五花肉片", spec: "油花均勻", weight: "300g", temp: "冷凍", price: 280, badge: "香煎推薦" },
+            { img: "商品圖片/07_羊肉塊帶皮帶骨_280.jpg", name: "羊肉塊(帶皮帶骨)", spec: "油脂適中", weight: "300g", temp: "冷凍", price: 280, badge: "獨家販售" }
         ];
 
         const chickenProducts = [
-            { name: "火鍋雞肉片", spec: "去皮雞胸/腿肉片", weight: "300g", temp: "冷凍", badge: "輕食火鍋" }
+            { img: "商品圖片/15_火鍋雞肉片_135.jpg", name: "火鍋雞肉片", spec: "去皮雞胸/腿肉片", weight: "300g", temp: "冷凍", price: 135, badge: "輕食火鍋" }
         ];
 
         function renderProductCard(p) {
-            let weightHtml = `<div class="product-weight"><i class="fas fa-weight-hanging"></i> ${p.weight}</div>`;
             let tempIcon = p.temp === "冷藏" ? "fa-thermometer-half" : "fa-snowflake";
-            let badgeHtml = p.badge ? `<span>🏷️ ${p.badge}</span>` : "";
             return `
                 <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="${p.img}" alt="${p.name}" loading="lazy">
+                    </div>
                     <div class="card-body">
-                        <div class="product-name">
-                            ${p.name}
-                            ${badgeHtml ? `<span>${p.badge}</span>` : ''}
+                        <div class="product-name">${p.name}</div>
+                        <div class="product-meta">
+                            <span class="tag tag-temp"><i class="fas ${tempIcon}"></i> ${p.temp}</span>
+                            <span class="tag tag-weight"><i class="fas fa-weight-hanging"></i> ${p.weight}</span>
                         </div>
-                        <div class="product-desc">
-                            <span class="product-temp"><i class="fas ${tempIcon}"></i> ${p.temp}</span>
-                        </div>
-                        ${weightHtml}
-                        <div class="spec-badge">
-                            <i class="fas fa-cut"></i> ${p.spec || "新鮮現切"}
+                        <div class="product-desc"><i class="fas fa-cut" style="color:#c9a06a;"></i> ${p.spec}</div>
+                        <div class="product-price-row">
+                            <span class="product-price">$${p.price}</span>
+                            ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ''}
                         </div>
                     </div>
                 </div>
@@ -597,15 +297,15 @@
 
         function renderCategory(icon, title, products) {
             if (!products || products.length === 0) return "";
-            const count = products.length;
             return `
                 <div class="category">
-                    <div class="category-header">
+                    <div class="category-header" onclick="toggleCategory(this)">
                         <div class="category-icon">${icon}</div>
                         <div class="category-title">${title}</div>
-                        <div class="category-count">${count} 種品項</div>
+                        <div class="category-count">${products.length} 種品項</div>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
                     </div>
-                    <div class="product-grid" id="grid-${title.replace(/\s/g, '')}">
+                    <div class="product-grid">
                         ${products.map(p => renderProductCard(p)).join('')}
                     </div>
                 </div>
@@ -613,56 +313,27 @@
             `;
         }
 
-        function renderAllSections() {
-            const container = document.getElementById('product-sections');
-            if (!container) return;
-            let html = '';
-            html += renderCategory('🐷', '台灣嚴選豬肉', porkProducts);
-            html += renderCategory('🥩', '進口優質牛肉', beefProducts);
-            html += renderCategory('🐏', '鮮嫩羊肉', lambProducts);
-            html += renderCategory('🐔', '安心雞肉', chickenProducts);
-            html += `<div style="background: #fff3e6; border-radius: 32px; padding: 1.5rem; text-align: center; margin: 1rem 0 2rem;">
-                        <i class="fas fa-tag" style="color:#bc6f3a; font-size: 1.5rem;"></i>
-                        <p style="margin-top: 0.5rem; font-size: 0.95rem;">📢 客製化服務：任何肉品皆可代為切片、切塊、去骨，請現場洽詢親切老闆！堅持台灣豬肉，每日新鮮供應完為止。</p>
-                    </div>`;
-            container.innerHTML = html;
+        function toggleCategory(header) {
+            const grid = header.nextElementSibling;
+            const icon = header.querySelector('.toggle-icon');
+            if (grid.style.display === 'none') {
+                grid.style.display = 'grid';
+                icon.className = 'fas fa-chevron-down toggle-icon';
+            } else {
+                grid.style.display = 'none';
+                icon.className = 'fas fa-chevron-right toggle-icon';
+            }
         }
-        
-        renderAllSections();
 
-        function addToggleListener() {
-            const categories = document.querySelectorAll('.category');
-            categories.forEach(cat => {
-                const header = cat.querySelector('.category-header');
-                const grid = cat.querySelector('.product-grid');
-                if (!header || !grid) return;
-                header.style.cursor = 'pointer';
-                header.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    const isHidden = grid.style.display === 'none';
-                    if (isHidden) {
-                        grid.style.display = 'grid';
-                    } else {
-                        grid.style.display = 'none';
-                    }
-                });
-                const toggleIcon = document.createElement('i');
-                toggleIcon.className = 'fas fa-chevron-down';
-                toggleIcon.style.marginLeft = '12px';
-                toggleIcon.style.fontSize = '0.9rem';
-                toggleIcon.style.opacity = '0.6';
-                header.appendChild(toggleIcon);
-                const observer = new MutationObserver(() => {
-                    if (grid.style.display === 'none') {
-                        toggleIcon.className = 'fas fa-chevron-right';
-                    } else {
-                        toggleIcon.className = 'fas fa-chevron-down';
-                    }
-                });
-                observer.observe(grid, { attributes: true, attributeFilter: ['style'] });
-            });
-        }
-        setTimeout(addToggleListener, 150);
+        document.getElementById('product-sections').innerHTML =
+            renderCategory('🐷', '台灣嚴選豬肉', porkProducts) +
+            renderCategory('🥩', '進口優質牛肉', beefProducts) +
+            renderCategory('🐏', '鮮嫩羊肉', lambProducts) +
+            renderCategory('🐔', '安心雞肉', chickenProducts) +
+            `<div style="background:#fff3e6;border-radius:32px;padding:1.5rem;text-align:center;margin:1rem 0 2rem;">
+                <i class="fas fa-tag" style="color:#bc6f3a;font-size:1.5rem;"></i>
+                <p style="margin-top:0.5rem;font-size:0.95rem;">📢 客製化服務：任何肉品皆可代為切片、切塊、去骨，請現場洽詢親切老闆！堅持台灣豬肉，每日新鮮供應完為止。</p>
+            </div>`;
     </script>
 </body>
 </html>
